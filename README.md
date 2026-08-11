@@ -1,4 +1,4 @@
-# 🛒 Analisis Performa Penjualan
+# Analisis Performa Penjualan
 
 ## Tentang Project
 
